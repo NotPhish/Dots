@@ -1,0 +1,18 @@
+*{
+    background:black;
+    font-family: JetBrainsMono;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+#workspaces,
+#window,
+#clock,
+#cpu,
+#memory {
+    opacity: 1;
+    margin-right: 6px;
+    padding: 4px 4px;
+    border-radius: 10px;
+    color:white;
+}
